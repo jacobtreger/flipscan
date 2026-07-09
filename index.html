@@ -55,7 +55,7 @@ process as seamless as possible for you two, so you don't miss a stitch of infor
 <span class="k">He has personally viewed every single image and read everything about every home in here —
 <b style="color:var(--ink)">ask him any question about any property. Just ask.</b></span></div>
 <div class="card"><h3>HOW TO NAVIGATE THIS PAGE</h3>
-<b>1.</b> Scroll down — each section is one full screen, in order: the market read, then zips <b>85254 → 85258 → 85251 → 85250</b>, then the verdict.<br>
+<b>1.</b> Scroll down — each section is one full screen, in order: the market read, then zips <b>85254 → 85258 → 85251 → 85250 → SOUTH SCOTTSDALE 85257</b>, then the verdict.<br>
 <b>2.</b> Tap <span class="btn">📷</span> next to any home to open its full photo gallery in a new tab.<br>
 <b>3.</b> Tap <span class="btn">🛰</span> to see exactly where that home sits on the live map.<br>
 <b>4.</b> Every table is sorted <b>least → most expensive</b>.<br>
@@ -125,6 +125,13 @@ completed flip, cut $16k on 6/23 and still sitting. It's our EXIT BENCHMARK for 
 warning label on the zip's absorption.</div></div>
 <div class="card"><h3>Full 85250 inventory (asc)</h3><table><tbody id="z2"></tbody></table></div></div>
 
+<div class="slide"><h2>SOUTH SCOTTSDALE — 85257 · the softest zip = negotiation country</h2>
+<div class="card"><h3>JDT MARKET READ</h3><div class="op"><b>Median $572.8k, DOWN −7.0% YoY — the weakest zip in the entire scan = maximum
+negotiation leverage.</b> But eyes open: finished 3/2s here ask only $689-700k, so the dated-to-renovated spread on SMALL homes is thin
+(~$95k gross). The play is BIG-FOOTAGE dated stock: <b>6801 E Palm Ln — $640k · 1,976 sqft · $324/sqft</b> against Cambridge at $431/sqft
+finished, and <b>8611 E Garfield — $730k · 2,040 sqft</b>. Cheapest door in all of South Scottsdale: <b>6426 E Wilshire Dr, $603,500.</b>
+Old Town/ASU proximity adds the STR-exit premium. All interiors below = verification pending (the eye tour comes before any offer).</div></div>
+<div class="card"><h3>Qualifying 3/2 · pool · fee-simple candidates (asc)</h3><table><tbody id="z5"></tbody></table></div></div>
 <div class="slide"><h2>THE VERDICT — where JDT's first offer goes</h2>
 <div class="card"><div class="op"><b>#1 MACKENZIE ($625k ask):</b> open $585k citing the systems gauntlet · target ≤$605k ·
 scope $135k · exit band $860-890k (Montecito/Sells comps) · projected margin ≈ <b class="g">$95-130k</b> on ~$210k cash, ~5 months.<br>
@@ -140,6 +147,7 @@ const Z1=[[625000,"3/2",1716,"8509 E Mackenzie Dr","TARGET 1 · toured, DATED"],
 const Z2=[[765000,"3/2",1450,"8225 E Crestwood Way","interior verify pending"],[798000,"3/2.5",2820,"7351 E Keim Dr","verify · big-sf caution"]];
 const Z3=[];
 const Z4=[[675000,"3/2",1415,"15425 N 63rd St","TARGET 3 · pool eye-verified"],[719000,"3/2",1688,"6259 E Acoma Dr","interior verify pending"],[725000,"3/2",1408,"13016 N 48th Pl","interior verify pending"],[737777,"3/2",1434,"5811 E Crocus Dr","interior verify pending"],[749500,"3/2",1458,"6871 E Kings Ave","interior verify pending"],[749900,"3/2",1248,"16410 N 66th St","interior verify pending"],[750000,"3/2",1691,"14825 N 58th St","interior verify pending"],[799999,"3/2",1985,"15220 N 52nd St","verify · 8,299 lot"],[845000,"3/2",1912,"5345 E Gelding Dr","interior verify pending"],[848000,"3/2",2005,"6769 E Grandview Dr","interior verify pending"],[859999,"3/2",1882,"5002 E Le Marche Ave","interior verify pending"],[879000,"3/2",1820,"6815 E Phelps Rd","interior verify pending"],[895000,"3/2",2258,"5525 E Karen Dr","interior verify pending"],[950000,"3/2",2263,"6325 E Sweetwater Ave","interior verify pending"],[989000,"3/2",2181,"6240 E Nisbet Rd","interior verify pending"]];
+const Z5=[[603500,"3/2",1611,"6426 E Wilshire Dr","CHEAPEST · verify interior"],[620000,"3/2",1576,"7308 E Polk St","verify interior"],[625000,"3/2",1556,"2538 N 69th St","verify interior"],[639000,"3/2",1464,"2518 N 87th Ter","verify interior"],[640000,"3/2",1976,"6801 E Palm Ln","BIG-SF VALUE $324/sf · verify"],[665000,"3/2",1092,"7418 E Fillmore St","tiny sf — caution $609/sf"],[675000,"3/2",1619,"6713 E Almeria Rd","verify interior"],[680000,"3/2",1717,"6902 E Diamond St","verify interior"],[694000,"3/2",1582,"7412 E Princeton Ave","verify interior"],[720000,"3/2",1645,"2630 N 83rd Pl","verify interior"],[730000,"3/2",2040,"8611 E Garfield St","BIG-SF $358/sf · verify"],[750000,"3/2",1678,"8330 E Monte Vista Rd","verify interior"],[750000,"3/2",1879,"2044 N 71st St","verify interior"],[755000,"3/2",1498,"2216 N 74th Way","verify interior"],[800000,"3/2",1819,"7233 E Monte Vista Rd","verify interior"],[825000,"3/2",1914,"8059 E Cambridge Ave","verify · near exit-price"],[840000,"3/2",2294,"1703 N 74th Pl","BIG-SF $366/sf · verify"]];
 function row(h,zip){const[p,bb,sf,a,n]=h;const tag=n.includes("TARGET")?"t-buy":(n.includes("COMP")?"t-comp":(n.includes("TRAP")?"t-trap":""));
 return`<tr><td class="num"><b>$${p.toLocaleString()}</b></td><td>${bb}</td><td class="num">${sf.toLocaleString()}</td>
 <td>${a}</td><td>${n?`<span class="tag ${tag}">${n}</span>`:""}</td>
@@ -150,4 +158,5 @@ document.getElementById("z1").innerHTML=hdr+Z1.map(h=>row(h,"85251")).join("");
 document.getElementById("z2").innerHTML=hdr+Z2.map(h=>row(h,"85250")).join("");
 document.getElementById("z3").innerHTML=hdr+`<tr><td colspan="6" style="padding:14px"><b>Zero qualifying listings exist</b> — every under-$1M pool home here is already renovated. This zip gets hunted OFF-MARKET (the JDT pipeline already holds one: 8302 N 85th Pl).</td></tr>`;
 document.getElementById("z4").innerHTML=hdr+Z4.map(h=>row(h,"85254")).join("");
+document.getElementById("z5").innerHTML=hdr+Z5.map(h=>row(h,"85257")).join("");
 </script>
